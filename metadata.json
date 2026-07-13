@@ -1,0 +1,6 @@
+{
+  "name": "USA Gig Worker Tax Shock & Survival Kit",
+  "description": "An interactive tax estimator, mileage deduction calculator, and penalty tracker designed to help gig workers estimate quarterly taxes and avoid IRS penalties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

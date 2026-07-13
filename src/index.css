@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+
+  --color-obsidian: #121212;
+  --color-surface: #1C1C1E;
+  --color-surface-border: #2C2C2E;
+  --color-emerald: #00B67A;
+  --color-emerald-dim: rgba(0, 182, 122, 0.1);
+  --color-coral: #FF5C5C;
+  --color-coral-dim: rgba(255, 92, 92, 0.1);
+  --color-text-primary: #F5F5F7;
+  --color-text-secondary: #8E8E93;
+}
+
+.midnight-theme {
+  --color-obsidian: #000000;
+  --color-surface: #0a0a0b;
+  --color-surface-border: #1a1a1c;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #9f9fa3;
+}
+
+/* Custom inputs and layout animations */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  background: #2C2C2E;
+  height: 6px;
+  border-radius: 9999px;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-top: -5px; /* Centers thumb on the 6px track */
+  background-color: #00B67A;
+  height: 16px;
+  width: 16px;
+  border-radius: 50%;
+  transition: transform 150ms ease, background-color 150ms ease;
+  box-shadow: 0 0 10px rgba(0, 182, 122, 0.3);
+}
+
+input[type="range"]:active::-webkit-slider-thumb {
+  transform: scale(1.25);
+  background-color: #00e096;
+}
+
+/* Tabular numbers formatting */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Accordion max-height transitions */
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease;
+  opacity: 0;
+}
+
+.accordion-content.open {
+  max-height: 500px;
+  opacity: 1;
+}
+
